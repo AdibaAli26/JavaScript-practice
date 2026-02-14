@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="form.js"></script>
+</head>
+<body>
+    <!-- name should be 3 letter
+    phone number shoiuld be 10 digit only numbers no letters -->
+    <h1>Form Validation</h1>
+    <p>Name<input type="text"  required onkeyup="printMe(this.value)"></p>
+    <ul id="result"></ul>
+    <p>Age<input type="text" id="age" required></p>
+    <p>Phone<input type="text" id="phone" required></p>
+    <button onClick=validate()>Submit</button>
+    
+</body>
+</html>
